@@ -1,3 +1,5 @@
+**Tiếng Việt** | [English](README.en.md)
+
 # Tuần 01 · Khung minirl và Tic-Tac-Toe
 
 ## Mục đích

@@ -1,3 +1,5 @@
+**Tiếng Việt** | [English](README.en.md)
+
 # Tuần 02 · Multi-Armed Bandits (Bài toán Tay Kéo Đa Nhánh)
 
 ## Mục đích
